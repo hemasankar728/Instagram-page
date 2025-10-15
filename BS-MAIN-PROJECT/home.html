@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INSTAGRAM</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- icon-links -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- favicon -->
+    <link rel="icon" type="image/x-icon" href="./assets/instagrm-icon">
+    <style>
+        .search {
+            font-weight: 600;
+            font-size: 17px;
+        }
+
+        .search:hover {
+            color: blue;
+        }
+
+        .img-insta {
+            height: 350px;
+            width: 400px;
+        }
+
+        .insta-logo {
+            width: 190px;
+            height: 80px;
+            margin-left: 19px;
+        }
+
+        .profile-img {
+            height: 35px;
+        }
+
+        /* hovers */
+        .insta-nav:hover {
+            color: rgb(26, 30, 230);
+        }
+
+        .dropup button {
+            width: 250px;
+            margin-top: 20px;
+            margin-left: -60px;
+        }
+
+        .dropdown-menu {
+            width: 250px;
+        }
+
+        .ex-con {
+            height: 800px;
+        }
+
+        /* css */
+        .carousel-wrapper {
+            display: flex;
+            width: 300%;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        #slide1:checked~.carousel-wrapper {
+            transform: translateX(10%);
+        }
+
+        #slide2:checked~.carousel-wrapper {
+            transform: translateX(-104%);
+        }
+
+        #slide3:checked~.carousel-wrapper {
+            transform: translateX(-210%);
+        }
+
+        .post-two {
+            padding: 100px 20px;
+            margin-left: 1100px;
+            width: 200px;
+            margin-top: 170px;
+        }
+
+        .carousel-wrapper {
+            width: 90%;
+            max-width: 700px;
+            margin-top: -100px;
+            position: relative;
+        }
+
+        #slide-one:checked~.carousel-wrapper .slides {
+            transform: translateX(0%);
+        }
+
+        #slide-two:checked~.carousel-wrapper .slides {
+            transform: translateX(-50%);
+        }
+
+        .carousel-box {
+            overflow: hidden;
+            border-radius: 10px;
+            padding: 20px;
+            height: 100px;
+        }
+
+        .switch-acc-one {
+            position: fixed;
+            margin-left: 800px;
+            margin-top: -70px;
+        }
+
+        .slides img {
+            width: 90px;
+            height: 80px;
+        }
+
+        .slides {
+            display: flex;
+            width: 200%;
+            transition: transform 0.6s ease-in-out;
+        }
+
+        /* Slide movement */
+        #slide-one:checked~.carousel-wrapper .slides {
+            transform: translateX(0%);
+        }
+
+        #slide-two:checked~.carousel-wrapper .slides {
+            transform: translateX(-50%);
+        }
+
+        .prestiges input {
+            visibility: hidden;
+        }
+
+        .prestiges {
+            margin-left: 100px;
+        }
+
+        .pro-img {
+            border-radius: 50%;
+            height: 60px;
+            width: 60px;
+        }
+
+        .profile-name {
+            margin-left: 90px;
+            margin-top: -50px;
+        }
+
+        .switch {
+            margin-left: 300px;
+            margin-top: -50px;
+            font-size: 14px;
+            position: absolute;
+        }
+
+        .Suggested {
+            opacity: 0.6;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 16px;
+        }
+
+        .see-all {
+            font-size: 14px;
+            font-weight: 600;
+            margin-top: -36px;
+            margin-left: 300px;
+            position: absolute;
+        }
+
+        .sugg-img-one {
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+        }
+
+        .sugg-title-one {
+            font-weight: 600;
+            margin-top: -48px;
+            margin-left: 70px;
+        }
+
+        .followed {
+            margin-left: 70px;
+            font-size: 13px;
+            margin-top: -13px;
+        }
+
+        .switch-acc {
+            margin-left: 800px;
+            margin-top: 400px;
+        }
+
+        .follow {
+            margin-left: 300px;
+            margin-top: -50px;
+            position: absolute;
+            font-size: 13px;
+            font-weight: 600;
+        }
+.message-pro-img{
+                 width: 30px;
+                 height: 30px;
+                 border-radius: 50%;
+                 margin-left: 30px;
+}
+.profile-hr{
+    display: none;
+}
+        .mera-ver a {
+            text-decoration: none;
+            font-size: 13px;
+            opacity: 0.6;
+            color: black;
+            margin-left: 10px;
+        }
+
+        .profile-img-hr {
+            height: 40px;
+            width: 40px;
+            margin-left: -750px;
+            margin-top: -700px;
+        }
+
+        .hr-navin {
+            font-weight: 600;
+            margin-left: -695px;
+            margin-top: -380px;
+            font-size: 14px;
+        }
+
+        .hour {
+            font-weight: 600;
+            margin-left: -620px;
+            margin-top: -35px;
+            font-size: 14px;
+            opacity: 0.6;
+        }
+
+        .dodts {
+            font-weight: 600;
+            font-size: 20px;
+            margin-left: -180px;
+            margin-top: -35px;
+        }
+
+        .location {
+            font-weight: 600;
+            font-size: 12px;
+            margin-left: -697px;
+            margin-top: -30px;
+        }
+
+        .carrear {
+            margin-left: -750px;
+            width: 600px;
+        }
+
+        .icons-bars {
+            margin-top: 30px;
+            margin-left: -750px;
+        }
+
+        .save {
+            margin-left: 440px;
+        }
+
+        .hash-tags {
+            margin-left: -750px;
+        }
+
+        .insta-home {
+            visibility: hidden;
+        }
+
+        /* message-btn */
+        .message-btn {
+            margin-left: 850px;
+            margin-top: -800px;
+        }
+        .mgs-icon{
+            margin-left: -20px;
+            position: absolute;
+            width: 30px;
+            height: 30px;
+        }
+
+        @media screen and (max-width:768px) {
+            .resp-insta-logo {
+                visibility: hidden;
+            }
+
+            .resp-insta-home {
+                visibility: visible;
+            }
+
+            .resp-insta-nav a {
+                visibility: hidden;
+            }
+
+            .resp-ex-con {
+                width: 100px;
+                position: fixed;
+            }
+
+            .resp-switch-acc-one {
+                visibility: hidden;
+            }
+
+            .resp-prestiges {
+                margin-left: -120px;
+            }
+
+            .resp-img-post {
+                margin-left: -220px;
+            }
+            .resp-message-btn {
+                margin-left: 450px;
+                margin-top: -1000px;
+                width: 200px;
+                height: 50px;
+            }
+           .resp-message-pro-img{
+            visibility: hidden;
+           }
+           
+        }
+    </style>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="90">
+    <nav class="navbar navbar-expand-lg bg-light navbar-light fixed-top" style="width:250px">
+        <div class="row">
+            <div class="col-lg-12 col-md-2 col-sm-3">
+                <div class="col-3 ex-con resp-ex-con">
+                    <div class="img-insta resp-img-insta">
+                        <img class="img-fluid insta-logo resp-insta-logo" src="./assets/login2.png" alt="insta">
+
+                        <i class="fa fa-instagram insta-home resp-insta-home"
+                            style="font-size:24px;margin-left: -170px;"></i>
+                        <br>
+                        <div class="insta-nav resp-insta-nav p-2">
+                            <i class="fa fa-home" style="font-size:30px;margin-left:30px;"></i>&nbsp;&nbsp;
+                            <a class="text-decoration-none text-dark search" href="#">Home</a>
+                        </div>
+                        <div class="insta-nav resp-insta-nav">
+                            <i class="fa fa-search mt-4" style="font-size:30px;margin-left:30px;"></i>&nbsp;&nbsp;
+                            <a class="text-decoration-none text-dark search" href="#">Search</a>
+                        </div>
+                        <div class="insta-nav resp-insta-nav p-2">
+                            <i class="fa fa-compass  mt-4" style="font-size:30px;margin-left:30px;"></i>&nbsp;&nbsp;
+                            <a class="text-decoration-none text-dark search" href="#">Explorer</a>
+                        </div>
+                        <div class="insta-nav resp-insta-nav p-2">
+                            <i class="fa fa-film mt-4" style="font-size:24px;margin-left:30px;"></i>&nbsp;&nbsp;
+                            <a class="text-decoration-none text-dark search" href="#">Reels</a>
+                        </div>
+                        <div class="insta-nav resp-insta-nav p-2">
+                            <i class="fa fa-paper-plane-o mt-4"
+                                style="font-size:24px;margin-left: 30px;"></i>&nbsp;&nbsp;
+                            <a class="text-decoration-none text-dark search" href="#">Message</a>
+                        </div>
+                        <div class="insta-nav resp-insta-nav p-2">
+                            <i class="fa fa-heart-o mt-4" style="font-size:24px;margin-left: 30px;"></i>&nbsp;&nbsp;
+                            <a class="text-decoration-none text-dark search" href="#">Notifications</a>
+                        </div>
+                        <div class="insta-nav resp-insta-nav p-2">
+                            <i class="fa fa-plus-square-o mt-4"
+                                style="font-size:24px;margin-left: 30px;"></i>&nbsp;&nbsp;
+                            <a class="text-decoration-none text-dark search" href="#">Create</a>
+                        </div>
+                        <div class="insta-nav resp-insta-nav p-2">
+                            <img class="profile-img img-fluid border rounded-5 mt-4 ms-4" src="./assets/profile-img.jpg"
+                                alt="profile-img">&nbsp;&nbsp;
+                            <a class="text-decoration-none text-dark search" href="#"
+                                style="margin-top: 30px;position: absolute;">Profile</a>
+                        </div>
+                        <div class="dropup insta-nav resp-insta-nav">
+                            <button type="button" class="btn" data-bs-toggle="dropdown">
+                                <i class="fa fa-bars" style="font-size:26px;margin-left: 20px;"></i>&nbsp;&nbsp;
+                                <a class="text-decoration-none text-dark search" href="#">More</a>
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item search" href="#">
+                                        <i class="fa fa-gear" style="font-size:20px">&nbsp;&nbsp;
+                                            Settings</a></i>
+                                <li><a class="dropdown-item mt-4" href="#">
+                                        <i class="fa fa-line-chart" style="font-size:24px"></i>&nbsp;&nbsp;Your
+                                        Activity</a></li>
+                                <li>
+                                <li><a class="dropdown-item mt-4" href="#">
+
+                                        <i class="fa fa-bookmark-o" style="font-size:24px"></i>&nbsp;&nbsp;Save</a></li>
+                                <li><a class="dropdown-item mt-4" href="#">
+                                        <i class="fa fa-sun-o" style="font-size:24px"></i>&nbsp;&nbsp;Switch
+                                        Appearence</a></li>
+                                <li><a class="dropdown-item mt-4" href="#">
+                                        <i class="fa fa-exclamation-triangle"
+                                            style="font-size:24px"></i>&nbsp;&nbsp;Report a
+                                        problem</a></li>
+                                <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item m-3" href="#">
+                                        Switch Account</a></li>
+                                <hr class="dropdown-divider">
+                                <li><a class="dropdown-item m-3" href="#">
+                                        Log out</a></li>
+                            </ul>
+                        </div>
+                        <div class="dropup insta-nav resp-insta-nav">
+                            <button type="button" class="btn" data-bs-toggle="dropdown">
+                                <i class="fa fa-sitemap" style="font-size:26px;margin-left: 20px;"></i>&nbsp;&nbsp;
+                                <a class="text-decoration-none text-dark search" href="#"> Meta</a>
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item search" href="#">
+                                        <i class="fa fa-circle-o text-dark" style="font-size:20px">&nbsp;&nbsp;Meta AI</a></i>
+                                <li><a class="dropdown-item mt-4" href="#">
+
+                                        <i class="fa fa-magic" style="font-size:24px"></i>&nbsp;&nbsp;AI Studio</a></li>
+                                <li>
+                                <li><a class="dropdown-item mt-4" href="#">
+
+                                        <i class="fa fa-link" style="font-size:24px"></i>&nbsp;&nbsp;Threads</a></li>
+                                <li><a class="dropdown-item mt-4" href="#">
+                                        <i class="fa fa-sun-o" style="font-size:24px"></i>&nbsp;&nbsp;Watsapp</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div id="section1" class="container" style="padding:100px 20px;margin-left:200px;width: 1300px;">
+        <div class="prestiges resp-prestiges">
+            <!-- Radio Controls -->
+            <input type="radio" name="slider" id="slide-one" checked>
+            <input type="radio" name="slider" id="slide-two">
+            <!-- Carousel -->
+            <div class="carousel-wrapper">
+                <div class="carousel-box">
+                    <div class="slides">
+                        <!-- Slide 1 -->
+                        <div class="slide">
+                            <img class="img-fluid" src="./assets/three.png" alt="Logo-1">
+                            <img class="img-fluid" src="./assets/two.png" alt="Logo-2">
+                            <img class="img-fluid" src="./assets/five.png" alt="Logo-4">
+                            <img class="img-fluid" src="./assets/six.png" alt="Logo-5">
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="slide">
+                            <img class="img-fluid" src="./assets/9.png" alt="Logo-4">
+                            <img class="img-fluid" src="./assets/six.png" alt="Logo-5">
+                            <img class="img-fluid" src="./assets/7.png" alt="Logo-6">
+                            <img class="img-fluid" src="./assets/8.png" alt="Logo-7">
+                            <img class="img-fluid" src="./assets/9.png" alt="Logo-8">
+                            <img class="img-fluid" src="./assets/10.png" alt="Logo-8">
+                        </div>
+                    </div>
+                </div>
+                <!-- Prev/Next Navigation -->
+                <div class="nav-buttons">
+                    <label for="slide-one" style="margin-left: -70px;">&#10094;</label>
+                    <label for="slide-two" style="margin-right: 20px;">&#10095;</label>
+                </div>
+            </div>
+
+            <div class="switch-acc-one resp-switch-acc-one">
+                <img class="pro-img border border-3 img-fluid" src="./assets/profile-img.jpg" alt="hema">
+                <p class="profile-name">s_oft._.soul <br> <span
+                        style="font-family: 'Times New Roman', Times, serif;">HEMA 🦋❤️</span></p>
+                <a class="switch text-decoration-none text" href="#">Switch</a>
+                <p class="Suggested">Suggested for you </p>
+                <a class="see-all  text-decoration-none text-dark" href="#">See all</a>
+                <img class="sugg-img-one img-fluid mt-1 " src="./assets/vino.png" alt="vino">
+                <p class="sugg-title-one ">tn_55_kolaru</p>
+                <p class="followed">Followed by _itz-itachii +6.....</p>
+                <a class="follow text-decoration-none" href="#">Follow</a>
+                <img class="sugg-img-one img-fluid mt-1 " src="./assets/rj.jpg" alt="vino">
+                <p class="sugg-title-one ">mr__ravuthar__2k4</p>
+                <p class="followed">Followed by _itz-itachii +6.....</p>
+                <a class="follow text-decoration-none" href="#">Follow</a>
+                <img class="sugg-img-one img-fluid mt-1 " src="./assets/anas.jpg" alt="vino">
+                <p class="sugg-title-one ">_anas._.bai_</p>
+                <p class="followed">Followed by _itz-itachii +6.....</p>
+                <a class="follow text-decoration-none" href="#">Follow</a>
+                <img class="sugg-img-one img-fluid mt-1 " src="./assets/hari.jpg" alt="vino">
+                <p class="sugg-title-one ">tn_55_kolaru</p>
+                <p class="followed">Followed by _itz-itachii +6.....</p>
+                <a class="follow text-decoration-none" href="#">Follow</a>
+                <img class="sugg-img-one img-fluid mt-1 " src="./assets/vino.png" alt="vino">
+                <p class="sugg-title-one ">__.sandy.__z</p>
+                <p class="followed">Followed by _itz_itachii +6.....</p>
+                <a class="follow text-decoration-none" href="#">Follow</a>
+                <div class="mera-ver">
+                    <a href="#">About</a>
+                    <a href="#">Help</a>
+                    <a href="#">Press</a>
+                    <a href="#">API</a>
+                    <a href="#">Jobs</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Privacy</a><br>
+                    <a href="#">Locations</a>
+                    <a href="#">Language</a>
+                    <a href="#">Meta Verified</a><br>
+                    <a href="#" style="margin-top: 20px;position: absolute;">© 2025 Instagram from Meta</a>
+                </div>
+            </div>
+            <div class="switch-acc">
+                <div class="img-post resp-img-postt">
+                    <img class="profile-img-hr resp-profile-img-hr img-fluid" src="./assets/five.png" alt="hr">
+                    <img class="profile-hr resp-profile-hr img-fluid" src="./assets/five.png" alt="hr">
+                    
+                    <p class="hr-navin">hr_navin_</p>
+                    <p class="hour">.1h</p>
+                    <p class="dodts">...</p>
+                    <p class="location">Chennai,India</p>
+                    <img class="carrear" src="./assets/hr-img.png" alt="hr-img">
+                    <div class="icons-bars">
+                        <i class="fa fa-heart-o me-3" style="font-size:24px"></i>
+                        <i class="fa fa-comment-o me-3" style="font-size:24px"></i>
+                        <i class="fa fa-paper-plane-o me-3" style="font-size:24px"></i>
+                        <i class="fa fa-bookmark-o save" style="font-size:24px"></i>
+                    </div>
+                    <div class="hash-tags mt-3">
+                        <h6>hr_navin_ <span style="font-weight: 400;">Freshers Hiring|Randstd|WRH🎯</span></h6>
+                        <p class="comment" style="font-size: 14px;">
+                            Dreaming of your first job? This
+                            might be your chance! <br>
+                            🧳Role:Work-from-Home<br>
+                            📍location:Pune <br> ✨Special:Flexible remote job <br>
+                            🙋‍♀️Who can apply?Freshers/0-1 year experienced candidates<br>
+                            🔗Apply now-link in story & broadcast channel<br>
+                            ⏳Hurry up before the deadline!
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="fixed" style="position: fixed;">
+                <button type="button"
+                    class="btn message-btn resp-message-btn btn-light border border-3 rounded-5 p-2 w-25" type="button"
+                    class="btn message-btn resp-message-btn btn-light border border-3 rounded-5 p-2 w-25">
+                    <img class="mgs-icon resp-mgs-icon img-fluid" src="./assets/instagram_message_icon.png" alt="message">
+                    <span style="font-weight: 600;margin-left: 40px;">Message</span>
+                    <img src="./assets/profile-img.jpg" alt="hema" class="img-fluid message-pro-img resp-message-pro-img">
+                </button>
+
+            </div>
+
+        </div>
+    </div>
+    <div id="section2 resp-section2" class="container-fluid post-two ">
+        <div class="img-post resp-img-post">
+            <img class="profile-img-hr img-fluid" src="./assets/maindscribe.png" alt="hr">
+            <p class="hr-navin">mindscribe_official</p>
+            <p class="dodts">...</p>
+            <p class="location">Mindscribe-The Upskilling Company</p>
+            <img class="carrear" src="./assets/maind.png" alt="hr-img">
+            <div class="icons-bars">
+                <i class="fa fa-heart-o me-3" style="font-size:24px"></i>
+                <i class="fa fa-comment-o me-3" style="font-size:24px"></i>
+                <i class="fa fa-paper-plane-o me-3" style="font-size:24px"></i>
+                <i class="fa fa-bookmark-o save" style="font-size:24px"></i>
+            </div>
+            <div class="hash-tags mt-3">
+                <h6>hr_navin_ <span style="font-weight: 400;">Freshers Hiring|Randstd|WRH🎯</span></h6>
+                <p class="comment" style="font-size: 14px;">
+                    Dreaming of your first job? This
+                    might be your chance! <br>
+                    🧳Role:Work-from-Home<br>
+                    📍location:Pune <br> ✨Special:Flexible remote job <br>
+                    🙋‍♀️Who can apply?Freshers/0-1 year experienced candidates<br>
+                    🔗Apply now-link in story & broadcast channel<br>
+                    ⏳Hurry up before the deadline!
+                </p>
+            </div>
+        </div>
+    </div>
+    <div id="section3" class="container-fluid "
+        style="padding:100px 20px;width: 200px;margin-left: 1100px;margin-top: 170px;">
+        <div class="img-post resp-img-post">
+            <img class="profile-img-hr img-fluid" src="./assets/five.png" alt="hr">
+            <p class="hr-navin">hr_navin_</p>
+            <p class="hour">.1h</p>
+            <p class="dodts">...</p>
+            <p class="location">Chennai,India</p>
+            <img class="carrear" src="./assets/rj-deepak.png" alt="hr-img">
+            <div class="icons-bars">
+                <i class="fa fa-heart-o me-3" style="font-size:24px"></i>
+                <i class="fa fa-comment-o me-3" style="font-size:24px"></i>
+                <i class="fa fa-paper-plane-o me-3" style="font-size:24px"></i>
+                <i class="fa fa-bookmark-o save" style="font-size:24px"></i>
+            </div>
+            <div class="hash-tags mt-3">
+                <h6>hr_navin_ <span style="font-weight: 400;">Freshers Hiring|Randstd|WRH🎯</span></h6>
+                <p class="comment" style="font-size: 14px;">
+                    Dreaming of your first job? This
+                    might be your chance! <br>
+                    🧳Role:Work-from-Home<br>
+                    📍location:Pune <br> ✨Special:Flexible remote job <br>
+                    🙋‍♀️Who can apply?Freshers/0-1 year experienced candidates<br>
+                    🔗Apply now-link in story & broadcast channel<br>
+                    ⏳Hurry up before the deadline!
+                </p>
+            </div>
+        </div>
+    </div>
+    <div id="section3" class="container-fluid "
+        style="padding:100px 20px;width: 200px;margin-left: 1100px;margin-top: 170px;">
+        <div class="img-post resp-img-post">
+            <img class="profile-img-hr img-fluid" src="./assets/five.png" alt="hr">
+            <p class="hr-navin">hr_navin_</p>
+            <p class="hour">.1h</p>
+            <p class="dodts">...</p>
+            <p class="location">Chennai,India</p>
+            <img class="carrear" src="./assets/join.png" alt="hr-img">
+            <div class="icons-bars">
+                <i class="fa fa-heart-o me-3" style="font-size:24px"></i>
+                <i class="fa fa-comment-o me-3" style="font-size:24px"></i>
+                <i class="fa fa-paper-plane-o me-3" style="font-size:24px"></i>
+                <i class="fa fa-bookmark-o save" style="font-size:24px"></i>
+            </div>
+            <div class="hash-tags mt-3">
+                <h6>hr_navin_ <span style="font-weight: 400;">Freshers Hiring|Randstd|WRH🎯</span></h6>
+                <p class="comment" style="font-size: 14px;">
+                    Dreaming of your first job? This
+                    might be your chance! <br>
+                    🧳Role:Work-from-Home<br>
+                    📍location:Pune <br> ✨Special:Flexible remote job <br>
+                    🙋‍♀️Who can apply?Freshers/0-1 year experienced candidates<br>
+                    🔗Apply now-link in story & broadcast channel<br>
+                    ⏳Hurry up before the deadline!
+                </p>
+            </div>
+        </div>
+    </div>
+    <div id="section3" class="container-fluid "
+        style="padding:100px 20px;width: 200px;margin-left: 1100px;margin-top: 170px;">
+        <div class="img-post resp-img-post">
+            <img class="profile-img-hr img-fluid" src="./assets/five.png" alt="hr">
+            <p class="hr-navin">hr_navin_</p>
+            <p class="hour">.1h</p>
+            <p class="dodts">...</p>
+            <p class="location">Chennai,India</p>
+            <img class="carrear" src="./assets/sk.png" alt="hr-img">
+            <div class="icons-bars">
+                <i class="fa fa-heart-o me-3" style="font-size:24px"></i>
+                <i class="fa fa-comment-o me-3" style="font-size:24px"></i>
+                <i class="fa fa-paper-plane-o me-3" style="font-size:24px"></i>
+                <i class="fa fa-bookmark-o save" style="font-size:24px"></i>
+            </div>
+            <div class="hash-tags mt-3">
+                <h6>hr_navin_ <span style="font-weight: 400;">Freshers Hiring|Randstd|WRH🎯</span></h6>
+                <p class="comment" style="font-size: 14px;">
+                    Dreaming of your first job? This
+                    might be your chance! <br>
+                    🧳Role:Work-from-Home<br>
+                    📍location:Pune <br> ✨Special:Flexible remote job <br>
+                    🙋‍♀️Who can apply?Freshers/0-1 year experienced candidates<br>
+                    🔗Apply now-link in story & broadcast channel<br>
+                    ⏳Hurry up before the deadline!
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
